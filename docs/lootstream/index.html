@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LootStream v2.1.0 — Personal Media, Auto Live TV &amp; Arcade Server</title>
+  <meta name="description" content="Download LootStream v2.1.0 for Android, Android TV, Windows, Linux, and Roku. Stream movies, music, auto-generated 24/7 Live TV, IMDb messy file matches, and synced retro games with QR Phone Controller.">
+  <meta name="theme-color" content="#0E1015">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2.1.0">
+</head>
+<body>
+  <nav class="dual-hub-bar" aria-label="Ecosystem Switcher">
+    <div class="dual-hub-inner">
+      <span class="dual-hub-brand">
+        <span class="dual-hub-dot" aria-hidden="true"></span>
+        BIGBKOG ECOSYSTEM
+      </span>
+      <div class="dual-hub-links">
+        <a href="../index.html" class="dual-hub-pill">🏠 All Apps Hub</a>
+        <a href="../lootdrop/index.html" class="dual-hub-pill">📦 LootDrop</a>
+        <a href="./index.html" class="dual-hub-pill active" aria-current="page">🎬 LootStream</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ls-shell">
+    <section class="ls-hero">
+      <div class="ls-hero-grid">
+        <div>
+          <span class="hero-badge">🎬 LOOTSTREAM v2.1.0 • ZERO-SUBSCRIPTION HOME STREAMING</span>
+          <h1 class="ls-hero-title">
+            <span class="gradient-title">Your Personal Streaming &amp; Synced Retro Arcade</span>
+          </h1>
+          <p class="ls-hero-sub">
+            Stream your movies, shows, and music with IMDb messy-file auto-matching, watch automatically generated 24/7 Live TV channels, and play synced retro games on Android TV &amp; Roku using your phone as a QR touchscreen controller.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#downloads" class="btn btn-primary">⬇️ Download v2.1.0 Apps &amp; Hosts</a>
+            <a href="#local-connect" class="btn btn-cyan">🚀 Connect to Your Host</a>
+            <a href="https://github.com/BIGBKOG/LootStream" target="_blank" rel="noopener" class="btn btn-outline">GitHub Source</a>
+          </div>
+        </div>
+
+        <aside class="hero-status-panel" aria-label="Release Snapshot">
+          <div class="status-panel-head">
+            <span>ECOSYSTEM TELEMETRY</span>
+            <span class="live-dot">ONLINE</span>
+          </div>
+          <div class="status-kv-grid">
+            <div class="status-kv">
+              <span>Current Version</span>
+              <strong id="hero-latest-tag">v2.1.0</strong>
+            </div>
+            <div class="status-kv">
+              <span>Build Status</span>
+              <strong id="hero-latest-updated">Checking...</strong>
+            </div>
+            <div class="status-kv">
+              <span>Platforms</span>
+              <strong>Android, TV, Win, Linux, Roku</strong>
+            </div>
+            <div class="status-kv">
+              <span>Host Ports</span>
+              <strong>8765 TCP / 8766 UDP</strong>
+            </div>
+          </div>
+          <a href="#features" class="btn btn-sm btn-outline" style="width:100%;">Explore v2.1.0 Capabilities ↓</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block" id="downloads">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Download LootStream Across All 5 Platforms</h2>
+          <p class="section-sub">Install a Windows or Linux Host Server on your media PC, then connect from Android, Android TV, Roku, or any browser.</p>
+        </div>
+        <a href="https://github.com/BIGBKOG/LootStream/releases" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View All GitHub Releases</a>
+      </div>
+
+      <div class="downloads-grid">
+        <!-- Android & Android TV -->
+        <article class="platform-card">
+          <div class="platform-head">
+            <div class="platform-icon" aria-hidden="true">🤖</div>
+            <span class="platform-tag">v2.1.0 APK</span>
+          </div>
+          <h3>Android &amp; Android TV</h3>
+          <p>Unified Jetpack Compose app with mobile touch theater, D-pad leanback TV layout, Live TV guide, and built-in retro arcade with Game Sync &amp; TV QR Phone Controller.</p>
+          <div class="platform-meta" id="meta-android-apk">LootStream-Android-TV-v2.1.0.apk</div>
+          <div class="platform-actions">
+            <a id="dl-android-apk" href="https://github.com/BIGBKOG/LootStream/releases" target="_blank" rel="noopener" class="btn btn-primary btn-sm">⬇️ Download Android / TV APK</a>
+          </div>
+        </article>
+
+        <!-- Windows Host -->
+        <article class="platform-card">
+          <div class="platform-head">
+            <div class="platform-icon" aria-hidden="true">🪟</div>
+            <span class="platform-tag">WINDOWS 10/11</span>
+          </div>
+          <h3>Windows Host Server</h3>
+          <p>Desktop host with automatic IMDb messy filename matching, auto-generated 24/7 Live TV builder, Game Sync storage, and AMD AMF / Intel QSV transcoding.</p>
+          <div class="platform-meta" id="meta-windows-exe">LootStreamHost-Setup.exe • Rolling Build</div>
+          <div class="platform-actions">
+            <a id="dl-windows-exe" href="https://github.com/BIGBKOG/LootStream/releases/download/host-latest/LootStreamHost-Setup.exe" target="_blank" rel="noopener" class="btn btn-cyan btn-sm">⬇️ Download Setup (.exe)</a>
+          </div>
+        </article>
+
+        <!-- Linux Host -->
+        <article class="platform-card">
+          <div class="platform-head">
+            <div class="platform-icon" aria-hidden="true">🐧</div>
+            <span class="platform-tag">LINUX .DEB / .RUN</span>
+          </div>
+          <h3>Linux Host Server</h3>
+          <p>Lightweight headless &amp; Web Theater media daemon with Intel Quick Sync / VA-API GPU transcoding, UDP :8766 discovery, and system service support.</p>
+          <div class="platform-meta" id="meta-linux-deb">LootStreamHost-Linux.deb / .run</div>
+          <div class="platform-actions">
+            <a id="dl-linux-deb" href="https://github.com/BIGBKOG/LootStream/releases/download/host-latest/LootStreamHost-Linux.deb" target="_blank" rel="noopener" class="btn btn-cyan btn-sm">⬇️ Download .DEB Package</a>
+            <a id="dl-linux-run" href="https://github.com/BIGBKOG/LootStream/releases/download/host-latest/LootStreamHost-Linux.run" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Universal .RUN Installer</a>
+            <button type="button" class="btn btn-outline btn-sm" data-toggle-drawer="linux-drawer">Terminal Install Steps</button>
+          </div>
+        </article>
+
+        <!-- Roku Channel -->
+        <article class="platform-card">
+          <div class="platform-head">
+            <div class="platform-icon" aria-hidden="true">📺</div>
+            <span class="platform-tag">ROKU CHANNEL</span>
+          </div>
+          <h3>Roku TV &amp; Stick App</h3>
+          <p>BrightScript channel featuring Movies, TV Shows, Auto Live TV channels, and big-screen Retro Arcade controlled right from your phone via QR code.</p>
+          <div class="platform-meta" id="meta-roku-zip">LootStream-Roku.zip • Sideload Package</div>
+          <div class="platform-actions">
+            <a id="dl-roku-zip" href="https://github.com/BIGBKOG/LootStream/releases/download/host-latest/LootStream-Roku.zip" target="_blank" rel="noopener" class="btn btn-primary btn-sm">⬇️ Download Roku .ZIP</a>
+            <button type="button" class="btn btn-outline btn-sm" data-toggle-drawer="roku-drawer">Roku Sideload Guide</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Linux Setup Drawer -->
+      <div class="setup-drawer" id="linux-drawer">
+        <h3 style="font-size: 16px; margin-bottom: 6px;">🐧 Linux Quick Install Command</h3>
+        <p style="font-size: 13px; color: var(--text-muted);">Install the Debian/Ubuntu package cleanly along with FFmpeg and VA-API dependencies:</p>
+        <div class="code-row">
+          <span>sudo apt update && sudo apt install -y ./LootStreamHost-Linux.deb</span>
+          <button type="button" class="btn btn-sm btn-outline" data-copy-text="sudo apt update && sudo apt install -y ./LootStreamHost-Linux.deb">Copy Command</button>
+        </div>
+      </div>
+
+      <!-- Roku Setup Drawer -->
+      <div class="setup-drawer" id="roku-drawer">
+        <h3 style="font-size: 16px; margin-bottom: 6px;">📺 Roku Developer Mode Sideloading</h3>
+        <p style="font-size: 13px; color: var(--text-muted); line-height: 1.7;">
+          1. On your Roku remote press <strong>Home ×3, Up ×2, Right, Left, Right, Left, Right</strong> to enable Developer Mode and note your Roku IP.<br>
+          2. Open <code>http://&lt;your-roku-ip&gt;</code> in your browser, log in with username <code>rokudev</code> and your developer password.<br>
+          3. Upload <strong>LootStream-Roku.zip</strong> and launch the channel—your LootStream Host will be auto-discovered on your Wi-Fi!
+        </p>
+      </div>
+    </section>
+
+    <section class="section-block" id="features">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">What’s New in LootStream v2.1.0</h2>
+          <p class="section-sub">Select a system module below to inspect how LootStream handles detection, channels, arcade sync, and connectivity.</p>
+        </div>
+      </div>
+
+      <div class="feature-tabs" role="tablist" aria-label="LootStream Feature Deep-Dive">
+        <button type="button" class="feature-tab-btn active" data-feature="library">🧠 IMDb Messy File Matcher</button>
+        <button type="button" class="feature-tab-btn" data-feature="livetv">📺 Auto 24/7 Live TV</button>
+        <button type="button" class="feature-tab-btn" data-feature="arcade">🕹️ Game Sync &amp; QR Controller</button>
+        <button type="button" class="feature-tab-btn" data-feature="reliability">🛰️ Discovery &amp; Hardware Transcode</button>
+      </div>
+
+      <div class="feature-stage" id="feature-stage"></div>
+    </section>
+
+    <section class="section-block" id="local-connect">
+      <div class="connect-card">
+        <div class="connect-form">
+          <h2 class="section-title">🖥️ Open Your Local LootStream Web Theater</h2>
+          <p class="section-sub">
+            Your LootStream Windows or Linux Host serves a full dark-neon Web Theater directly on port <code>8765</code>. Enter your LAN or Tailscale IP to launch it cleanly.
+          </p>
+          <form id="ls-connect-form">
+            <div class="connect-row">
+              <input type="text" id="ls-host-input" class="ls-input" style="flex: 1; min-width: 210px;" placeholder="Host IP (e.g. 192.168.1.50 or 100.x.y.z)" aria-label="LootStream Host IP">
+              <input type="text" id="ls-port-input" class="ls-input" style="width: 96px;" value="8765" aria-label="Port">
+              <button type="submit" class="btn btn-cyan">Launch Theater →</button>
+            </div>
+            <label style="display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text-muted); margin-top: 10px; cursor: pointer;">
+              <input type="checkbox" id="ls-https-toggle"> Use HTTPS instead of HTTP
+            </label>
+          </form>
+          <div class="recent-hosts-row" id="recent-hosts-row"></div>
+          <p id="ls-connect-feedback" style="font-size: 12.5px; color: var(--text-muted);"></p>
+        </div>
+
+        <div class="ports-box">
+          <strong style="font-size: 14px;">Host Connectivity Checklist</strong>
+          <div class="port-item">
+            <span>Web Theater, API &amp; Streams</span>
+            <code>TCP :8765</code>
+          </div>
+          <div class="port-item">
+            <span>Automatic LAN Host Discovery</span>
+            <code>UDP :8766</code>
+          </div>
+          <div class="port-item">
+            <span>Remote Mesh Fallback</span>
+            <code>Tailscale IP</code>
+          </div>
+          <a href="../lootdrop/index.html" class="btn btn-sm btn-outline" style="margin-top: 4px;">📦 Switch to LootDrop Free Games App</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="ls-footer">
+      <span>LootStream v2.1.0 • Part of the BIGBKOG Dual Ecosystem</span>
+      <div class="footer-links">
+        <a href="../index.html">🏠 All Apps Hub</a>
+        <a href="../lootdrop/index.html">📦 LootDrop Web</a>
+        <a href="https://github.com/BIGBKOG/LootStream" target="_blank" rel="noopener">LootStream GitHub</a>
+        <a href="https://github.com/BIGBKOG/LootDrop" target="_blank" rel="noopener">LootDrop GitHub</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js?v=2.1.0"></script>
+</body>
+</html>
